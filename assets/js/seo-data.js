@@ -1,4 +1,4 @@
-﻿/**
+/**
  * MR. HELPER - SEO MAPPING & SERVICE DIRECTORY
  * Includes all 10 official in-app services with localized data for Hyderabad, Warangal, and Hanamkonda
  */
