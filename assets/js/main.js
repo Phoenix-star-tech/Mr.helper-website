@@ -65,29 +65,26 @@ function initSearchWidget() {
     const service = serviceSelect?.value || 'plumber';
     const city = citySelect?.value || 'hyderabad';
 
-    // Target specific dedicated SEO landing page if available, else open services page with query params
-    const staticCombinations = [
-      'plumber-in-hyderabad',
-      'plumber-in-warangal',
-      'plumber-in-hanamkonda',
-      'electrician-in-hyderabad',
-      'electrician-in-warangal',
-      'electrician-in-hanamkonda',
-      'ac-repair-in-hyderabad',
-      'ac-repair-in-warangal',
-      'home-cleaning-in-hyderabad',
-      'home-cleaning-in-warangal'
-    ];
+    const serviceSlugMap = {
+      'plumber': 'plumber-in',
+      'electrician': 'electrician-in',
+      'carpenter': 'carpenter-in',
+      'painting': 'painters-in',
+      'ac-repair': 'ac-repair-in',
+      'home-cleaning': 'cleaning-services-in',
+      'labour': 'labour-services-in',
+      'transportation': 'transport-services-in',
+      'beauty-service': 'beauty-services-in',
+      'tuition': 'home-tuition-in'
+    };
 
-    const targetSlug = `${service}-in-${city}`;
-    const isInServicesSubfolder = window.location.pathname.includes('/services/');
-    const basePath = isInServicesSubfolder ? '' : 'services/';
+    const validCities = ['hyderabad', 'warangal', 'hanamkonda', 'kazipet'];
+    const prefix = serviceSlugMap[service];
 
-    if (staticCombinations.includes(targetSlug)) {
-      window.location.href = `${basePath}${targetSlug}.html`;
+    if (prefix && validCities.includes(city)) {
+      window.location.href = `/${prefix}-${city}/`;
     } else {
-      // Direct to services catalog with filters
-      window.location.href = `${isInServicesSubfolder ? '../' : ''}services.html?service=${service}&city=${city}`;
+      window.location.href = `/services.html?service=${encodeURIComponent(service)}&city=${encodeURIComponent(city)}`;
     }
   };
 

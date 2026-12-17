@@ -1,0 +1,402 @@
+services:
+  - type: web
+    name: mr-helper-website
+    runtime: static
+    staticPublishPath: .
+    routes:
+      - type: redirect
+        source: /index.html
+        destination: /
+      - type: redirect
+        source: /index
+        destination: /
+      - type: redirect
+        source: /services
+        destination: /services.html
+      - type: redirect
+        source: /services/
+        destination: /services.html
+      - type: redirect
+        source: /founders
+        destination: /founders.html
+      - type: redirect
+        source: /founders/
+        destination: /founders.html
+      - type: redirect
+        source: /contact
+        destination: /contact.html
+      - type: redirect
+        source: /contact/
+        destination: /contact.html
+      - type: redirect
+        source: /privacy-policy
+        destination: /privacy-policy.html
+      - type: redirect
+        source: /privacy-policy/
+        destination: /privacy-policy.html
+      - type: redirect
+        source: /terms
+        destination: /terms.html
+      - type: redirect
+        source: /terms/
+        destination: /terms.html
+      - type: redirect
+        source: /services/plumber-in-hyderabad.html
+        destination: /plumber-in-hyderabad/
+      - type: redirect
+        source: /services/plumber-in-hyderabad
+        destination: /plumber-in-hyderabad/
+      - type: redirect
+        source: /services/plumber-in-warangal.html
+        destination: /plumber-in-warangal/
+      - type: redirect
+        source: /services/plumber-in-warangal
+        destination: /plumber-in-warangal/
+      - type: redirect
+        source: /services/plumber-in-hanamkonda.html
+        destination: /plumber-in-hanamkonda/
+      - type: redirect
+        source: /services/plumber-in-hanamkonda
+        destination: /plumber-in-hanamkonda/
+      - type: redirect
+        source: /services/electrician-in-hyderabad.html
+        destination: /electrician-in-hyderabad/
+      - type: redirect
+        source: /services/electrician-in-hyderabad
+        destination: /electrician-in-hyderabad/
+      - type: redirect
+        source: /services/electrician-in-warangal.html
+        destination: /electrician-in-warangal/
+      - type: redirect
+        source: /services/electrician-in-warangal
+        destination: /electrician-in-warangal/
+      - type: redirect
+        source: /services/electrician-in-hanamkonda.html
+        destination: /electrician-in-hanamkonda/
+      - type: redirect
+        source: /services/electrician-in-hanamkonda
+        destination: /electrician-in-hanamkonda/
+      - type: redirect
+        source: /services/ac-repair-in-hyderabad.html
+        destination: /ac-repair-in-hyderabad/
+      - type: redirect
+        source: /services/ac-repair-in-hyderabad
+        destination: /ac-repair-in-hyderabad/
+      - type: redirect
+        source: /services/ac-repair-in-warangal.html
+        destination: /ac-repair-in-warangal/
+      - type: redirect
+        source: /services/ac-repair-in-warangal
+        destination: /ac-repair-in-warangal/
+      - type: redirect
+        source: /services/home-cleaning-in-hyderabad.html
+        destination: /cleaning-services-in-hyderabad/
+      - type: redirect
+        source: /services/home-cleaning-in-hyderabad
+        destination: /cleaning-services-in-hyderabad/
+      - type: redirect
+        source: /services/home-cleaning-in-warangal.html
+        destination: /cleaning-services-in-warangal/
+      - type: redirect
+        source: /services/home-cleaning-in-warangal
+        destination: /cleaning-services-in-warangal/
+      - type: redirect
+        source: /electrician-services/index.html
+        destination: /electrician-services/
+      - type: redirect
+        source: /electrician-services
+        destination: /electrician-services/
+      - type: redirect
+        source: /plumbing-services/index.html
+        destination: /plumbing-services/
+      - type: redirect
+        source: /plumbing-services
+        destination: /plumbing-services/
+      - type: redirect
+        source: /carpentry-services/index.html
+        destination: /carpentry-services/
+      - type: redirect
+        source: /carpentry-services
+        destination: /carpentry-services/
+      - type: redirect
+        source: /painting-services/index.html
+        destination: /painting-services/
+      - type: redirect
+        source: /painting-services
+        destination: /painting-services/
+      - type: redirect
+        source: /ac-repair-services/index.html
+        destination: /ac-repair-services/
+      - type: redirect
+        source: /ac-repair-services
+        destination: /ac-repair-services/
+      - type: redirect
+        source: /cleaning-services/index.html
+        destination: /cleaning-services/
+      - type: redirect
+        source: /cleaning-services
+        destination: /cleaning-services/
+      - type: redirect
+        source: /labour-services/index.html
+        destination: /labour-services/
+      - type: redirect
+        source: /labour-services
+        destination: /labour-services/
+      - type: redirect
+        source: /transport-services/index.html
+        destination: /transport-services/
+      - type: redirect
+        source: /transport-services
+        destination: /transport-services/
+      - type: redirect
+        source: /beauty-services/index.html
+        destination: /beauty-services/
+      - type: redirect
+        source: /beauty-services
+        destination: /beauty-services/
+      - type: redirect
+        source: /tuition-services/index.html
+        destination: /tuition-services/
+      - type: redirect
+        source: /tuition-services
+        destination: /tuition-services/
+      - type: redirect
+        source: /electrician-in-hyderabad/index.html
+        destination: /electrician-in-hyderabad/
+      - type: redirect
+        source: /electrician-in-hyderabad
+        destination: /electrician-in-hyderabad/
+      - type: redirect
+        source: /electrician-in-warangal/index.html
+        destination: /electrician-in-warangal/
+      - type: redirect
+        source: /electrician-in-warangal
+        destination: /electrician-in-warangal/
+      - type: redirect
+        source: /electrician-in-hanamkonda/index.html
+        destination: /electrician-in-hanamkonda/
+      - type: redirect
+        source: /electrician-in-hanamkonda
+        destination: /electrician-in-hanamkonda/
+      - type: redirect
+        source: /electrician-in-kazipet/index.html
+        destination: /electrician-in-kazipet/
+      - type: redirect
+        source: /electrician-in-kazipet
+        destination: /electrician-in-kazipet/
+      - type: redirect
+        source: /plumber-in-hyderabad/index.html
+        destination: /plumber-in-hyderabad/
+      - type: redirect
+        source: /plumber-in-hyderabad
+        destination: /plumber-in-hyderabad/
+      - type: redirect
+        source: /plumber-in-warangal/index.html
+        destination: /plumber-in-warangal/
+      - type: redirect
+        source: /plumber-in-warangal
+        destination: /plumber-in-warangal/
+      - type: redirect
+        source: /plumber-in-hanamkonda/index.html
+        destination: /plumber-in-hanamkonda/
+      - type: redirect
+        source: /plumber-in-hanamkonda
+        destination: /plumber-in-hanamkonda/
+      - type: redirect
+        source: /plumber-in-kazipet/index.html
+        destination: /plumber-in-kazipet/
+      - type: redirect
+        source: /plumber-in-kazipet
+        destination: /plumber-in-kazipet/
+      - type: redirect
+        source: /carpenter-in-hyderabad/index.html
+        destination: /carpenter-in-hyderabad/
+      - type: redirect
+        source: /carpenter-in-hyderabad
+        destination: /carpenter-in-hyderabad/
+      - type: redirect
+        source: /carpenter-in-warangal/index.html
+        destination: /carpenter-in-warangal/
+      - type: redirect
+        source: /carpenter-in-warangal
+        destination: /carpenter-in-warangal/
+      - type: redirect
+        source: /carpenter-in-hanamkonda/index.html
+        destination: /carpenter-in-hanamkonda/
+      - type: redirect
+        source: /carpenter-in-hanamkonda
+        destination: /carpenter-in-hanamkonda/
+      - type: redirect
+        source: /carpenter-in-kazipet/index.html
+        destination: /carpenter-in-kazipet/
+      - type: redirect
+        source: /carpenter-in-kazipet
+        destination: /carpenter-in-kazipet/
+      - type: redirect
+        source: /painters-in-hyderabad/index.html
+        destination: /painters-in-hyderabad/
+      - type: redirect
+        source: /painters-in-hyderabad
+        destination: /painters-in-hyderabad/
+      - type: redirect
+        source: /painters-in-warangal/index.html
+        destination: /painters-in-warangal/
+      - type: redirect
+        source: /painters-in-warangal
+        destination: /painters-in-warangal/
+      - type: redirect
+        source: /painters-in-hanamkonda/index.html
+        destination: /painters-in-hanamkonda/
+      - type: redirect
+        source: /painters-in-hanamkonda
+        destination: /painters-in-hanamkonda/
+      - type: redirect
+        source: /painters-in-kazipet/index.html
+        destination: /painters-in-kazipet/
+      - type: redirect
+        source: /painters-in-kazipet
+        destination: /painters-in-kazipet/
+      - type: redirect
+        source: /ac-repair-in-hyderabad/index.html
+        destination: /ac-repair-in-hyderabad/
+      - type: redirect
+        source: /ac-repair-in-hyderabad
+        destination: /ac-repair-in-hyderabad/
+      - type: redirect
+        source: /ac-repair-in-warangal/index.html
+        destination: /ac-repair-in-warangal/
+      - type: redirect
+        source: /ac-repair-in-warangal
+        destination: /ac-repair-in-warangal/
+      - type: redirect
+        source: /ac-repair-in-hanamkonda/index.html
+        destination: /ac-repair-in-hanamkonda/
+      - type: redirect
+        source: /ac-repair-in-hanamkonda
+        destination: /ac-repair-in-hanamkonda/
+      - type: redirect
+        source: /ac-repair-in-kazipet/index.html
+        destination: /ac-repair-in-kazipet/
+      - type: redirect
+        source: /ac-repair-in-kazipet
+        destination: /ac-repair-in-kazipet/
+      - type: redirect
+        source: /cleaning-services-in-hyderabad/index.html
+        destination: /cleaning-services-in-hyderabad/
+      - type: redirect
+        source: /cleaning-services-in-hyderabad
+        destination: /cleaning-services-in-hyderabad/
+      - type: redirect
+        source: /cleaning-services-in-warangal/index.html
+        destination: /cleaning-services-in-warangal/
+      - type: redirect
+        source: /cleaning-services-in-warangal
+        destination: /cleaning-services-in-warangal/
+      - type: redirect
+        source: /cleaning-services-in-hanamkonda/index.html
+        destination: /cleaning-services-in-hanamkonda/
+      - type: redirect
+        source: /cleaning-services-in-hanamkonda
+        destination: /cleaning-services-in-hanamkonda/
+      - type: redirect
+        source: /cleaning-services-in-kazipet/index.html
+        destination: /cleaning-services-in-kazipet/
+      - type: redirect
+        source: /cleaning-services-in-kazipet
+        destination: /cleaning-services-in-kazipet/
+      - type: redirect
+        source: /labour-services-in-hyderabad/index.html
+        destination: /labour-services-in-hyderabad/
+      - type: redirect
+        source: /labour-services-in-hyderabad
+        destination: /labour-services-in-hyderabad/
+      - type: redirect
+        source: /labour-services-in-warangal/index.html
+        destination: /labour-services-in-warangal/
+      - type: redirect
+        source: /labour-services-in-warangal
+        destination: /labour-services-in-warangal/
+      - type: redirect
+        source: /labour-services-in-hanamkonda/index.html
+        destination: /labour-services-in-hanamkonda/
+      - type: redirect
+        source: /labour-services-in-hanamkonda
+        destination: /labour-services-in-hanamkonda/
+      - type: redirect
+        source: /labour-services-in-kazipet/index.html
+        destination: /labour-services-in-kazipet/
+      - type: redirect
+        source: /labour-services-in-kazipet
+        destination: /labour-services-in-kazipet/
+      - type: redirect
+        source: /transport-services-in-hyderabad/index.html
+        destination: /transport-services-in-hyderabad/
+      - type: redirect
+        source: /transport-services-in-hyderabad
+        destination: /transport-services-in-hyderabad/
+      - type: redirect
+        source: /transport-services-in-warangal/index.html
+        destination: /transport-services-in-warangal/
+      - type: redirect
+        source: /transport-services-in-warangal
+        destination: /transport-services-in-warangal/
+      - type: redirect
+        source: /transport-services-in-hanamkonda/index.html
+        destination: /transport-services-in-hanamkonda/
+      - type: redirect
+        source: /transport-services-in-hanamkonda
+        destination: /transport-services-in-hanamkonda/
+      - type: redirect
+        source: /transport-services-in-kazipet/index.html
+        destination: /transport-services-in-kazipet/
+      - type: redirect
+        source: /transport-services-in-kazipet
+        destination: /transport-services-in-kazipet/
+      - type: redirect
+        source: /beauty-services-in-hyderabad/index.html
+        destination: /beauty-services-in-hyderabad/
+      - type: redirect
+        source: /beauty-services-in-hyderabad
+        destination: /beauty-services-in-hyderabad/
+      - type: redirect
+        source: /beauty-services-in-warangal/index.html
+        destination: /beauty-services-in-warangal/
+      - type: redirect
+        source: /beauty-services-in-warangal
+        destination: /beauty-services-in-warangal/
+      - type: redirect
+        source: /beauty-services-in-hanamkonda/index.html
+        destination: /beauty-services-in-hanamkonda/
+      - type: redirect
+        source: /beauty-services-in-hanamkonda
+        destination: /beauty-services-in-hanamkonda/
+      - type: redirect
+        source: /beauty-services-in-kazipet/index.html
+        destination: /beauty-services-in-kazipet/
+      - type: redirect
+        source: /beauty-services-in-kazipet
+        destination: /beauty-services-in-kazipet/
+      - type: redirect
+        source: /home-tuition-in-hyderabad/index.html
+        destination: /home-tuition-in-hyderabad/
+      - type: redirect
+        source: /home-tuition-in-hyderabad
+        destination: /home-tuition-in-hyderabad/
+      - type: redirect
+        source: /home-tuition-in-warangal/index.html
+        destination: /home-tuition-in-warangal/
+      - type: redirect
+        source: /home-tuition-in-warangal
+        destination: /home-tuition-in-warangal/
+      - type: redirect
+        source: /home-tuition-in-hanamkonda/index.html
+        destination: /home-tuition-in-hanamkonda/
+      - type: redirect
+        source: /home-tuition-in-hanamkonda
+        destination: /home-tuition-in-hanamkonda/
+      - type: redirect
+        source: /home-tuition-in-kazipet/index.html
+        destination: /home-tuition-in-kazipet/
+      - type: redirect
+        source: /home-tuition-in-kazipet
+        destination: /home-tuition-in-kazipet/

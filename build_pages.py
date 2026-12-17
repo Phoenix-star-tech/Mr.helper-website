@@ -1,4 +1,4 @@
-﻿import os
+import os
 import json
 
 template = """<!DOCTYPE html>
@@ -19,8 +19,8 @@ template = """<!DOCTYPE html>
   <meta name="description" content="{meta_desc}">
   <meta name="keywords" content="{meta_keywords}">
   <meta name="author" content="Vashik Technologies">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://mrhelper.vashik.in/services/{slug}.html">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://mrhelper.vashik.in/{canonical_slug}/">
 
   <meta name="geo.region" content="IN-TG">
   <meta name="geo.placename" content="{city_name}">
@@ -28,7 +28,7 @@ template = """<!DOCTYPE html>
   <meta property="og:type" content="article">
   <meta property="og:title" content="{meta_title}">
   <meta property="og:description" content="{meta_desc}">
-  <meta property="og:image" content="../assets/images/app-mockup.jpg">
+  <meta property="og:image" content="https://mrhelper.vashik.in/assets/images/app-mockup.jpg">
 
   <link rel="icon" type="image/png" href="../assets/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,9 +44,9 @@ template = """<!DOCTYPE html>
     "@type": "{schema_type}",
     "name": "Mr. Helper - {service_name} in {city_name}",
     "image": "https://mrhelper.vashik.in/assets/images/mr-helper-logo-clean.png",
-    "@id": "https://mrhelper.vashik.in/services/{slug}.html",
-    "url": "https://mrhelper.vashik.in/services/{slug}.html",
-    "telephone": "+91-9123456789",
+    "@id": "https://mrhelper.vashik.in/{canonical_slug}/",
+    "url": "https://mrhelper.vashik.in/{canonical_slug}/",
+    "telephone": "+919381728045",
     "priceRange": "{price_range}",
     "address": {{
       "@type": "PostalAddress",
@@ -70,7 +70,7 @@ template = """<!DOCTYPE html>
   <header class="site-header">
     <div class="container">
       <nav class="navbar">
-        <a href="../index.html" class="brand-logo-wrap">
+        <a href="/" class="brand-logo-wrap">
           <img src="../assets/images/mr-helper-logo-clean.png" alt="Mr. Helper" class="brand-logo-img">
           <div class="brand-text">
             <span class="brand-title">Mr. Helper</span>
@@ -79,11 +79,11 @@ template = """<!DOCTYPE html>
         </a>
 
         <ul class="nav-menu">
-          <li><a href="../index.html" class="nav-link">Home</a></li>
-          <li><a href="../services.html" class="nav-link">All Services</a></li>
-          <li><a href="../founders.html" class="nav-link">Founders</a></li>
-          <li><a href="../index.html#faqs" class="nav-link">FAQs</a></li>
-          <li><a href="../contact.html" class="nav-link">Contact</a></li>
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/services.html" class="nav-link">All Services</a></li>
+          <li><a href="/founders.html" class="nav-link">Founders</a></li>
+          <li><a href="/#faq" class="nav-link">FAQs</a></li>
+          <li><a href="/contact.html" class="nav-link">Contact</a></li>
         </ul>
 
         <div class="nav-actions">
@@ -98,9 +98,9 @@ template = """<!DOCTYPE html>
   <div class="seo-breadcrumb-bar">
     <div class="container">
       <ul class="seo-breadcrumb-list">
-        <li class="seo-breadcrumb-item"><a href="../index.html">Home</a></li>
+        <li class="seo-breadcrumb-item"><a href="/">Home</a></li>
         <li class="seo-breadcrumb-item">›</li>
-        <li class="seo-breadcrumb-item"><a href="../services.html">Services</a></li>
+        <li class="seo-breadcrumb-item"><a href="/services.html">Services</a></li>
         <li class="seo-breadcrumb-item">›</li>
         <li class="seo-breadcrumb-item active">{short_service} in {city_name}</li>
       </ul>
@@ -196,8 +196,8 @@ template = """<!DOCTYPE html>
           © 2026 <strong>Mr. Helper</strong> by <strong>Vashik Technologies</strong>. All rights reserved.
         </div>
         <div>
-          <a href="../index.html" style="color: #60a5fa; margin-right: 14px;">Home</a>
-          <a href="../services.html" style="color: #60a5fa; margin-right: 14px;">All Services</a>
+          <a href="/" style="color: #60a5fa; margin-right: 14px;">Home</a>
+          <a href="/services.html" style="color: #60a5fa; margin-right: 14px;">All Services</a>
           <a href="https://play.google.com/store/apps/details?id=com.digital_engineering_enterprises_platform.mrhelper&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" style="color: #f97316;">Download App</a>
         </div>
       </div>
@@ -369,7 +369,7 @@ pages = [
         'city_name_upper': 'HYDERABAD',
         'short_service': 'Home Cleaning',
         'service_name': 'Cleaning Services',
-        'schema_type': 'HousePainter',
+        'schema_type': 'LocalBusiness',
         'price_range': '₹499 - ₹4999',
         'review_count': '11200',
         'hero_h1': 'Deep Home Cleaning & Sanitization in Hyderabad (Hyd)',
@@ -392,7 +392,7 @@ pages = [
         'city_name_upper': 'WARANGAL',
         'short_service': 'Home Cleaning',
         'service_name': 'Cleaning Services',
-        'schema_type': 'HousePainter',
+        'schema_type': 'LocalBusiness',
         'price_range': '₹449 - ₹3999',
         'review_count': '2900',
         'hero_h1': 'Deep Home Cleaning Services in Warangal',
@@ -414,11 +414,13 @@ for p in pages:
         for it in p['items']
     ])
     
+    canonical_slug = p['slug'].replace('home-cleaning-in-', 'cleaning-services-in-')
     html = template.format(
         meta_title=p['meta_title'],
         meta_desc=p['meta_desc'],
         meta_keywords=p['meta_keywords'],
         slug=p['slug'],
+        canonical_slug=canonical_slug,
         city_name=p['city_name'],
         city_name_upper=p['city_name_upper'],
         short_service=p['short_service'],
